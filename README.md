@@ -25,16 +25,46 @@ I enjoy turning real-world problems into reliable software, with particular inte
 ### Rutgers University — Institute for Health, Health Care Policy and Aging Research (IFH)
 **Software engineering & research technology | October 2024 – Present**
 
-- Lead development of the SATHI consumer application and contribute to the provider-facing application, which uses generative AI to draft health recommendations for review.
-- Design application architecture, REST APIs, PostgreSQL data models, authentication workflows, and AWS components using API Gateway, Lambda, RDS, and Bedrock.
-- Coordinate technical development, implementation planning, and collaboration with engineers and researchers.
-- Build research platforms and automate workflows, including the CCHH website, Geospatial Data Hub, US Flood Exposure Explorer, and Python/SharePoint-based Analytic Core automation.
+Develop software solutions for healthcare innovation, research operations, and digital health. My responsibilities span application development, system architecture, cloud integration, data engineering, automation, and technical project leadership.
+
+**SATHI — AI-powered diabetes prevention platform**
+
+- Lead development of the consumer application, coordinating a team of 5–6 developers across feature planning, technical design, implementation, and testing.
+- Contribute to the provider application, including an AI-assisted workflow that drafts personalized health recommendations for review by community health workers.
+- Design application architecture, PostgreSQL relational schemas, REST API endpoints, authentication flows, and frontend/backend integrations.
+- Work with AWS services including Amazon Bedrock, API Gateway, Lambda, RDS for PostgreSQL, S3, and Cognito to support AI-enabled application workflows and secure cloud infrastructure.
+- Translate clinical and research requirements into technical specifications, system designs, sprint plans, implementation tasks, and engineering documentation.
+
+**Research platforms & full-stack development**
+
+- Developed and maintain the Center for Climate, Health and Healthcare (CCHH) website, including responsive interfaces, research and publication content, and content management functionality.
+- Developed the Geospatial Data Hub to improve discovery of datasets relevant to climate and health research.
+- Contributed to development and expansion of the US Flood Exposure Explorer, increasing flood-event coverage from 3 to 89 events and supporting geospatial data integration and technical handover.
+- Build and maintain web interfaces and integrations using React, JavaScript, PHP, and WordPress, with attention to usability and maintainability.
+
+**Data engineering & workflow automation**
+
+- Developed the Analytic Core automation workflow using Python, SharePoint, and Power Automate to streamline documentation processing, revision tracking, and audit records.
+- Build Python-based utilities for research data processing, comparisons, extraction, transformation, and repeatable analysis workflows.
+- Support geospatial and research analytics using Python, R, SQL, and GIS tools, including data preparation and visualization for healthcare and environmental research.
+
+**Technical leadership & cross-functional collaboration**
+
+- Serve as a key technical point of contact for center projects, supporting system design, development planning, deployment coordination, and technical problem-solving.
+- Collaborate with researchers, clinicians, developers, and IT stakeholders to translate requirements into actionable software solutions.
+- Support technical aspects of research compliance, data security assessments, documentation, and institutional IT review processes.
+
+**Technologies:** Python, React, TypeScript, JavaScript, Node.js, SQL, PostgreSQL, AWS, Amazon Bedrock, PHP, WordPress, SharePoint, Power Automate, R, GIS
 
 ### The Daily Targum
 **Full Stack Developer | July 2023 – May 2024**
 
-- Developed editorial and content-management interfaces using React, TypeScript, Node.js, and MySQL.
-- Optimized database queries and backend APIs; automated build and testing workflows with GitHub Actions.
+- Developed responsive editorial and content-management interfaces using React and TypeScript to support article creation, publishing, and content management.
+- Integrated Node.js REST APIs with MySQL to support data exchange and end-to-end editorial workflows.
+- Optimized SQL queries, database indexing, and backend API operations to improve content retrieval efficiency.
+- Automated builds and testing using GitHub Actions, reducing manual release preparation and improving development workflow consistency.
+
+**Technologies:** React, TypeScript, Node.js, REST APIs, MySQL, GitHub Actions
 
 ## Engineering highlights
 
